@@ -8,6 +8,6 @@ print(moto)
 print(type(moto))
 print("-"*30)
 
-livro = {"chave": "valor"}
+livro = {"nome": "Luccas", "idade": 21, "logica": True}
 print(livro)
 print(type(livro))
